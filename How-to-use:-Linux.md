@@ -1,3 +1,5 @@
+Note: This might work on OS X too, if it does, let me know.
+
 ### How can I install this?
 
 Install Mono. [See here for info about how to do it](http://www.mono-project.com/docs/getting-started/install/linux/).

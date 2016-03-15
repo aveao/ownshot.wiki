@@ -1,4 +1,4 @@
-Note: This might work on OS X too, if it does, let me know.
+Note: This might work on OS X too, if it does, let me know by creating an issue on Github.
 
 ### How can I install this?
 

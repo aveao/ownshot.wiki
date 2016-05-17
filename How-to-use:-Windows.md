@@ -5,7 +5,7 @@ Then, download the v2.zip and extract it.
 
 On the directory you extracted them to, there are four files called `serverlink.txt, ftpuser.txt, ftppass.txt and ftpdir.txt`, you need to edit them.
 
-On `serverlink.txt` file, write the link it'll copy to copyboard. Replace image name with `imagename`. Ex. `http://ardao.me/files/imagename.png`
+On `serverlink.txt` file, write the link it'll copy to the clipboard. Replace image name with `imagename`. Ex. `http://ardao.me/files/imagename.png`
 
 On `ftpuser.txt` file, write the FTP username. Ex. `screenshotftpuser`.
 

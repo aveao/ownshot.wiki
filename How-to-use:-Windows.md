@@ -1,7 +1,7 @@
 ### How can I use this?
 First of all, create a FTP user in your server.
 
-Then, download the v2.zip and extract it.
+Then, download the v2.5.zip and extract it.
 
 On the directory you extracted them to, there are four files called `serverlink.txt, ftpuser.txt, ftppass.txt and ftpdir.txt`, you need to edit them.
 

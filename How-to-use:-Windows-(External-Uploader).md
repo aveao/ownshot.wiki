@@ -1,3 +1,5 @@
+# Releases after v3.0.1 will include prepacked external uploaders. If you download from there, skip the parts until "Run the `ownshot.exe` file".
+
 Download external uploader (some official ones available [here](https://github.com/ardaozkal/OwnShot-Uploaders)).
 
 Download and extract latest version of ownshot somewhere. I have it on my Documents/OwnShot folder. [It looks like this](https://0ws.pw/d930.png).
